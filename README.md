@@ -1,17 +1,11 @@
-## About Me
+![jacob wang — building something new](./banner.png)
 
-Hey, I'm **Jacob**! I'm the founder of [Solvere](https://solvere.sg) and an incoming freshman at Wharton (Davis Scholar). I work at the intersection of financial regulation, AI and video, and I also do power systems research.
+### hey, i'm jacob.
 
-## Projects
+i'm building something new with my brother luke and belle (still stealth, more soon).
 
-- [Solvere](https://solvere.sg) - mandatory compliance training as short films, written from the MAS notices and mapped obligation by obligation, so staff remember what they were trained on.*
-- [flexible-load-hc](https://github.com/jacobwanghy/flexible-load-hc) - hosting capacity and curtailment of flexible connections for large medium-voltage loads across SimBench grids. Submitted to IEEE PES General Meeting 2027.*
-- Dronaqua - autonomous drones for detecting PFAS contamination in water.*
+before this i founded [solvere](https://solvere.sg), compliance training films for MAS-regulated financial institutions (15 FIs, $300k angel pre-seed), and built dronaqua, solar-powered drones that detect and treat PFAS in water (utility patent, built with NUS and PUB). i also do research on power grids ([IEEE PES GM 2027, submitted](https://github.com/jacobwanghy/flexible-load-hc)) and particle detectors (CERN Beamline for Schools).
 
-## Background
+i believe the most valuable problems are the unglamorous ones: hiding in regulation, infrastructure, and old data.
 
-- Research at NUS and MIT
-- Intern, Dymon Asia Capital
-- USAMO qualifier · 1st in Asia, AMC 12A
-
-*Denotes project creator/co-founder.
+[jacobwang.space](https://jacobwang.space) &nbsp;·&nbsp; [x](https://x.com/jacobwanghy) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/jacobwanghy/)
